@@ -1,4 +1,5 @@
-## Why we use Git
+## Why do we use Git?
+Git provides us with the following useful characteristics that make it more useful than storing it locally or on other cloud services.
 ### Backups
 Our Git repositories are regularly backed up by GitHub to reduce the risk of data loss
 ### Source Control
@@ -24,3 +25,9 @@ Please keep separate directories for your personal copy of the repo, and the pro
 
 ## Git Documentation
 Please see [this link](https://help.github.com/en/articles/set-up-git) for help on learning the basics of Git. I will provide a layman's guide in a new page, but this tutorial provided by GitHub is pretty intuitive.
+
+There is install documentation for installing Git on Windows Machines. This NEEDS to be installed in order for you to be able to easily commit and push changes to the repo here.
+
+# Git: Walking through an example
+The best way to learn is to learn through an example. This narrative will provide you with **ALL** of the tools you need to bring code locally from your computer to the Simulation repo.
+## [UNDER CONSTRUCTION]
