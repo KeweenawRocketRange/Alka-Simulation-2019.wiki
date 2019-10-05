@@ -87,7 +87,10 @@ Any files that are modified within that folder will be potentially added to the 
 
 Step 5 begins after you have made changes to the code that you want reflected in the personal repository (and eventually the master branch of the public repository). Let's assume you've made changes and you're ready to show off your changes.
 
+
+***
 ### **NOTE: When you do `git clone` , you will not start off inside of the Alka-Simulation folder!! You need to `cd Alka`, hit tab, and then hit enter so that you step one more folder deep into the actual folder.**
+***
 
 To get the changes reflected online on the repository, perform these actions **in order!!!!**
 1. `git add *` - Using this command will add all of the files within the git directory that is on your computer.
