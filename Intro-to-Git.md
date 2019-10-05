@@ -30,4 +30,21 @@ There is install documentation for installing Git on Windows Machines. This NEED
 
 # Git: Walking through an example
 The best way to learn is to learn through an example. This narrative will provide you with **ALL** of the tools you need to bring code locally from your computer to the Simulation repo.
+
+## Step 1: Test that git was installed correctly.
+Did you install Git correctly as per the documentation? Let's try it!
+Open up Command Prompt, and try running the command `git`.
+You should see something like this.
+![Running the command git should pop this menu up if you installed it correctly.](https://i.imgur.com/QM62DjX.png)
+If you did not install it correctly, it will not recognize that command, and you will need to uninstall and reinstall Git. Make sure you follow the install documentation precisely, or this documentation will be of no use to you.
+## Step 2: Forking the repository
+When we want to make changes to **the master branch** of our code (I.E. the master copy of the code that everyone can see), we do not want to immediately make the changes to the "good" code. After all, you may think that your code is correct, but someone else may have a second opinion. For these reasons, we want our code to have a **review process**. To get started on this, we need to **fork** the repository and create your own personal copy of the repository. How do you do that?
+
+Well, it actually is not too complicated. Navigate to the Simulation repository, and you should see a fork button that looks like this...
+
+![The fork button](https://i.imgur.com/GAbr4oY.png)
+
+Go ahead and click that, and follow the instruction it presents you with. If done correctly, you will now have a
+
+
 ## [UNDER CONSTRUCTION]
