@@ -44,7 +44,42 @@ Well, it actually is not too complicated. Navigate to the Simulation repository,
 
 ![The fork button](https://i.imgur.com/GAbr4oY.png)
 
-Go ahead and click that, and follow the instruction it presents you with. If done correctly, you will now have a
+Go ahead and click that, and follow the instruction it presents you with. If done correctly, you should now have a copy of the master branch in your own personal repository. Take a look:
+
+![](blob:https://imgur.com/3c457b6c-30ed-4bb0-a66f-3a89b2395b1a)
+
+## Step 3: Do you know how command prompt works?
+
+Next, using **command prompt**, navigate to the directory that you want to store the files in. Make note of the possible useful commands below.
+* `cd` , which stands for "change directory" is the command that allows you to change the directory of the path that you want to move to.
+* `cd ..\` will move back in the directory by one level (E.G. if you are on `C:\Windows\Program Files x86` and use cd ..\, it will go to `C:\Windows`
+* `cd \` will move ALL the way back in the directory. (E.G. if you were on `C:\Windows\Program Files`, it would go to C:\
+* `cd` with conjunction of a filepath will allow you to move further into the filepath. For example, if you were in `C:\` and wanted to move to Program Files, you can do 'cd Windows\Program Files`
+* If you want to move to another drive, you can type in the name of the drive directly into command prompt to change the drive. For example, to move to the D drive you would only need to type in `D:`
+* You can use the tab key to auto complete file paths, or continue auto-completing paths that are within the current directory that you're in.
+
+## Step 4: git copy
+
+To copy the personal repository to your computer, you will need to make the use of another git command, which is `git copy X`, where X is an argument for the URL of the personal repo that you are copying to. Let's give it a shot.
+
+To grab the URL of the repository to clone it, click on the "clone or download" button on your personal repository, then copy the URL that is given:
+
+![](https://i.imgur.com/JdJQZVB.png)
+
+At this point, you should now be on the correct directory on command prompt. Run the following command...
+
+`git copy [URL]` and then hit enter, and it will copy the repository to that folder. I have run some of the command prompt commands below as an example.
+
+![I navigated back to C:\, then navigated to tmp as my choice for copying the repository.](https://i.imgur.com/hFYbprR.png)
+
+We can check and see if it copied correctly by navigating to that directory on the Windows explorer.
+
+![Looks like it worked.](blob:https://imgur.com/8ebb1f47-d475-45bc-8ce6-739999fdcc1d)
+
+Any files that are modified within that folder will be potentially added to the repo. Now you can start working on your code modifications etc.
+
+## Step 5 committing and pushing changes to the personal repository
+
 
 
 ## [UNDER CONSTRUCTION]
