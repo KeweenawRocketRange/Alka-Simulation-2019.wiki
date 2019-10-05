@@ -50,15 +50,19 @@ Go ahead and click that, and follow the instruction it presents you with. If don
 
 ## Step 3: Do you know how command prompt works?
 
+
+***
 Next, using **command prompt**, navigate to the directory that you want to store the files in. Make note of the possible useful commands below.
 * `cd` , which stands for "change directory" is the command that allows you to change the directory of the path that you want to move to.
 * `cd ..\` will move back in the directory by one level (E.G. if you are on `C:\Windows\Program Files x86` and use cd ..\, it will go to `C:\Windows`
 * `cd \` will move ALL the way back in the directory. (E.G. if you were on `C:\Windows\Program Files`, it would go to C:\
-* `cd` with conjunction of a filepath will allow you to move further into the filepath. For example, if you were in `C:\` and wanted to move to Program Files, you can do 'cd Windows\Program Files`
+* `cd` with conjunction of a filepath will allow you to move further into the filepath. For example, if you were in `C:\` and wanted to move to Program Files, you can do `cd Windows\Program Files`
 * If you want to move to another drive, you can type in the name of the drive directly into command prompt to change the drive. For example, to move to the D drive you would only need to type in `D:`
 * You can use the tab key to auto complete file paths, or continue auto-completing paths that are within the current directory that you're in.
+***
 
-## Step 4: git copy
+
+## Step 4: git clone
 
 To copy the personal repository to your computer, you will need to make the use of another git command, which is `git copy X`, where X is an argument for the URL of the personal repo that you are copying to. Let's give it a shot.
 
@@ -68,7 +72,7 @@ To grab the URL of the repository to clone it, click on the "clone or download" 
 
 At this point, you should now be on the correct directory on command prompt. Run the following command...
 
-`git copy [URL]` and then hit enter, and it will copy the repository to that folder. I have run some of the command prompt commands below as an example.
+`git clone [URL]` and then hit enter, and it will copy the repository to that folder. I have run some of the command prompt commands below as an example.
 
 ![I navigated back to C:\, then navigated to tmp as my choice for copying the repository.](https://i.imgur.com/hFYbprR.png)
 
