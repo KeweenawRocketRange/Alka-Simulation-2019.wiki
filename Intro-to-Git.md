@@ -97,7 +97,11 @@ To get the changes reflected online on the repository, perform these actions **i
 2. `git commit -a -m "MESSAGE GOES HERE"` - make sure all of your commits list what you've changed.
 3. `git push` - git push will push all of the changes to the repository online.
 
-You should now have
+You should now have any changes reflected on the repository. If you have finished all of your changes, you can now begin a pull request.
+
+## Step 6: Pull Requests, and Code Review
+
+Once you believe you are ready to merge the changes to the public repository, you will want to 
 
 
 
