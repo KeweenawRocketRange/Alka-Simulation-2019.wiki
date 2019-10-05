@@ -28,6 +28,8 @@ Please see [this link](https://help.github.com/en/articles/set-up-git) for help 
 
 There is install documentation for installing Git on Windows Machines. This NEEDS to be installed in order for you to be able to easily commit and push changes to the repo here.
 
+***
+
 # Git: Walking through an example
 The best way to learn is to learn through an example. This narrative will provide you with **ALL** of the tools you need to bring code locally from your computer to the Simulation repo.
 
@@ -37,6 +39,7 @@ Open up Command Prompt, and try running the command `git`.
 You should see something like this.
 ![Running the command git should pop this menu up if you installed it correctly.](https://i.imgur.com/QM62DjX.png)
 If you did not install it correctly, it will not recognize that command, and you will need to uninstall and reinstall Git. Make sure you follow the install documentation precisely, or this documentation will be of no use to you.
+
 ## Step 2: Forking the repository
 When we want to make changes to **the master branch** of our code (I.E. the master copy of the code that everyone can see), we do not want to immediately make the changes to the "good" code. After all, you may think that your code is correct, but someone else may have a second opinion. For these reasons, we want our code to have a **review process**. To get started on this, we need to **fork** the repository and create your own personal copy of the repository. How do you do that?
 
@@ -50,12 +53,10 @@ Go ahead and click that, and follow the instruction it presents you with. If don
 
 ## Step 3: Do you know how command prompt works?
 
-
-***
 Next, using **command prompt**, navigate to the directory that you want to store the files in. Make note of the possible useful commands below.
-* `cd` , which stands for "change directory" is the command that allows you to change the directory of the path that you want to move to.
-* `cd ..\` will move back in the directory by one level (E.G. if you are on `C:\Windows\Program Files x86` and use cd ..\, it will go to `C:\Windows`
-* `cd \` will move ALL the way back in the directory. (E.G. if you were on `C:\Windows\Program Files`, it would go to C:\
+* `cd` , which stands for **"change directory"** is the command that allows you to change the directory of the path that you want to move to.
+* `cd ..\` will move back in the directory **by one level** (E.G. if you are on `C:\Windows\Program Files x86` and use cd ..\, it will go to `C:\Windows`
+* `cd \` will move **ALL** the way back in the directory. (E.G. if you were on `C:\Windows\Program Files`, it would go to C:\
 * `cd` with conjunction of a filepath will allow you to move further into the filepath. For example, if you were in `C:\` and wanted to move to Program Files, you can do `cd Windows\Program Files`
 * If you want to move to another drive, you can type in the name of the drive directly into command prompt to change the drive. For example, to move to the D drive you would only need to type in `D:`
 * You can use the tab key to auto complete file paths, or continue auto-completing paths that are within the current directory that you're in.
