@@ -79,7 +79,7 @@ At this point, you should now be on the correct directory on command prompt. Run
 
 We can check and see if it copied correctly by navigating to that directory on the Windows explorer.
 
-![Looks like it worked.](blob:https://imgur.com/8ebb1f47-d475-45bc-8ce6-739999fdcc1d)
+![Looks like it worked.](https://i.imgur.com/2NBlFEb.png)
 
 Any files that are modified within that folder will be potentially added to the repo. Now you can start working on your code modifications etc.
 
