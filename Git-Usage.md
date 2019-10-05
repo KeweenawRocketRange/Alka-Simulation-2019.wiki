@@ -1,3 +1,4 @@
+# Intro to Git
 ## Why do we use Git?
 Git provides us with the following useful characteristics that make it more useful than storing it locally or on other cloud services.
 ### Backups
