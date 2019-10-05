@@ -49,7 +49,7 @@ Well, it actually is not too complicated. Navigate to the Simulation repository,
 
 Go ahead and click that, and follow the instruction it presents you with. If done correctly, you should now have a copy of the master branch in your own personal repository. Take a look:
 
-![](blob:https://imgur.com/3c457b6c-30ed-4bb0-a66f-3a89b2395b1a)
+![](https://i.imgur.com/fEcYx3M.png)
 
 ## Step 3: Do you know how command prompt works?
 
@@ -59,7 +59,7 @@ Next, using **command prompt**, navigate to the directory that you want to store
 * `cd \` will move **ALL** the way back in the directory. (E.G. if you were on `C:\Windows\Program Files`, it would go to C:\
 * `cd` with conjunction of a filepath will allow you to move further into the filepath. For example, if you were in `C:\` and wanted to move to Program Files, you can do `cd Windows\Program Files`
 * If you want to move to another drive, you can type in the name of the drive directly into command prompt to change the drive. For example, to move to the D drive you would only need to type in `D:`
-* You can use the tab key to auto complete file paths, or continue auto-completing paths that are within the current directory that you're in.
+* You can use the tab key to auto complete file paths, or continue auto-completing paths that are within the current directory that you're in. If you began to type in "Progr" and hit tab, it would autocomplete with Program Files if there was a filepath that matches that name.
 ***
 
 
@@ -84,6 +84,18 @@ We can check and see if it copied correctly by navigating to that directory on t
 Any files that are modified within that folder will be potentially added to the repo. Now you can start working on your code modifications etc.
 
 ## Step 5 committing and pushing changes to the personal repository
+
+Step 5 begins after you have made changes to the code that you want reflected in the personal repository (and eventually the master branch of the public repository). Let's assume you've made changes and you're ready to show off your changes.
+
+### **NOTE: When you do `git clone` , you will not start off inside of the Alka-Simulation folder!! You need to `cd Alka`, hit tab, and then hit enter so that you step one more folder deep into the actual folder.**
+
+To get the changes reflected online on the repository, perform these actions **in order!!!!**
+1. `git add *` - Using this command will add all of the files within the git directory that is on your computer.
+2. `git commit -a -m "MESSAGE GOES HERE"` - make sure all of your commits list what you've changed.
+3. `git push` - git push will push all of the changes to the repository online.
+
+You should now have
+
 
 
 
